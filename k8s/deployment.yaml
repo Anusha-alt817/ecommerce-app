@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: flask-container
-          image: flask-argocd:v1
+          image: flask-argocd:v2
           imagePullPolicy: Never
 
           ports:
